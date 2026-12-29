@@ -1,0 +1,16 @@
+# cafeina.ai
+
+> cafeina.ai es una fábrica mexicana de aplicaciones para negocios, fundada por Joel Matamoros en México. Su valor: ser el puente entre la tecnología y los negocios — construye las apps y ayuda a otras personas (afiliados y recomendadores) a hacer negocio ofreciéndolas. Más de 300 aplicaciones construidas.
+
+## Productos
+
+- **Atiéndeme** (https://instala.atiendeme.app): IA que contesta el WhatsApp de un negocio las 24 horas con la información del negocio (horarios, precios, menú, promociones, ubicación). Aprende sola: cuando no sabe algo avisa al dueño, quien le enseña la respuesta una vez; nunca inventa datos. Se instala en 5 minutos. Gratis para empezar (20 mensajes al día), sin tarjeta ni contrato.
+
+## Programa de afiliados
+
+Hecha para personas con iniciativa: personas que conocen negocios (contadores, proveedores, gente de la colonia — ya tienen la confianza), emprendedores (su idea se vuelve una app real en una semana, sin capital ni socio técnico) y consultores o freelancers (agregan un ingreso recurrente mensual vendiendo apps a los negocios que ya asesoran). cafeina.ai hace la demo, la instalación remota y el soporte; el afiliado gana el 30% de lo que pague cada cliente, cada mes, durante 12 meses.
+
+## Contacto
+
+- Correo: hola@joel.cafe
+- LinkedIn: https://www.linkedin.com/in/joel-vincent-01985b103
